@@ -1,6 +1,4 @@
-# Projeto de analise de fraudes
-
-# Detecção de fraudes em transações com cartão de crédito
+# Projeto de analise de fraudes - Detecção de fraudes em transações com cartão de crédito
 
 Projeto em Python para classificar transações como normais ou fraudulentas. O código e os resultados estão em [`Projeto_1.ipynb`](Projeto_1.ipynb).
 
